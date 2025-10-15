@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+     <form id="ai" >
+        <div><label for="ai">Hi I am Your AI Chat Bot</label></div>
+        <div><input type="text" placeholder="Enter Your Query" name="ai" id="ai"></div>
+        <button type="submit">Click</button>
+    </form>
+    <div id="ai-res"></div>
+    <script>
+         const formRef=addEventListener("submit",(e) =>{
+          e.preventDefault();
+           aiRef = document.querySelector("#ai-res")
+         aiRef.textContent= "You Query Is Submited"
+   }  
+)
+</script>
+</body>
+</html>
